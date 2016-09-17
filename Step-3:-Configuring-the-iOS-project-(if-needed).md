@@ -39,3 +39,7 @@
   	<key>BUGSNAG_API_KEY</key>
 	<string>whatever_your_api_key_is</string>
 	```
+
+
+[android-installation]: http://docs.bugsnag.com/platforms/android/#installation
+[ios-installation]:     http://docs.bugsnag.com/platforms/ios-objc/#installation
