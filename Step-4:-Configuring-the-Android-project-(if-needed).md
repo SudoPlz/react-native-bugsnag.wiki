@@ -41,3 +41,6 @@
         );
     }
 	```
+
+[android-installation]: http://docs.bugsnag.com/platforms/android/#installation
+[ios-installation]:     http://docs.bugsnag.com/platforms/ios-objc/#installation
