@@ -1,9 +1,9 @@
 ###[TL/DR] There are 4 Steps to install RNBugsnag.
 
-* Step 1: Setting up your bugsnag account.
-* Step 2: Installing the RNBugsnag react-native module.
-* Step 3: Configuring the iOS project (if needed)
-* Step 4: Configuring the Android project (if needed)
+* [Step 1: Setting up your bugsnag account](https://github.com/SudoPlz/react-native-bugsnag/wiki/Step-1:-Setting-up-your-bugsnag-account.)
+* [Step 2: Installing the RNBugsnag react-native module](https://github.com/SudoPlz/react-native-bugsnag/wiki/Step-2:-Installing-the-RNBugsnag-react-native-module.)
+* [Step 3: Configuring the iOS project (if needed)](https://github.com/SudoPlz/react-native-bugsnag/wiki/Step-3:-Configuring-the-iOS-project-(if-needed))
+* [Step 4: Configuring the Android project (if needed)](https://github.com/SudoPlz/react-native-bugsnag/wiki/Step-4:-Configuring-the-Android-project-(if-needed))
 
 ###You can safely skip reading the rest of this page.
 (aka Details you probably don't need to know)
