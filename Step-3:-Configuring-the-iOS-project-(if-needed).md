@@ -32,7 +32,7 @@
   
   c. Add your BUSNAG Api Key inside the `Info.Plist` file like so:
   
-  	Add a new entry with a key of: `BUGSNAG_API_KEY` and a value of your Bugsnag API KEY ([Usually found within your bugsnag project here](https://bugsnag.com/settings/)).
+  	Add a new entry with a key of: `BUGSNAG_API_KEY` and a value of your Bugsnag API KEY (You can find that within [https://app.bugsnag.com/settings/\<WHATEVER_YOUR_PROJECT_NAME>/projects](https://bugsnag.com/settings/)).
   	Opening the `Info.Plist` with a text editor your addition should look like this:
   	
   	```
