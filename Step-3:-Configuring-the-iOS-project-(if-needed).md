@@ -30,7 +30,7 @@
   }
   ```
   
-  c. Add your BUSNAG Api Key inside the Info.Plist like so:
+  c. Add your BUSNAG Api Key inside the `Info.Plist` file like so:
   
   	Add a new entry with a key of: `BUGSNAG_API_KEY` and a value of your Bugsnag API KEY ([Usually found within your project here](https://bugsnag.com/settings/)).
   	Opening the `Info.Plist` with a texBt editor your addition should look like this:
