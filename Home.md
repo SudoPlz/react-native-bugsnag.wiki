@@ -7,7 +7,8 @@ A logical way to use this library would be:
 
 1. Create an account to bugsnag and get a project id
 2. [Install (and configure*) this library](https://github.com/SudoPlz/react-native-bugsnag/wiki/Installation-(How-to-setup))
-3. [(Optional) Upload sourcemaps of your project to bugsnag (if you need to deobfuscate errors coming from minified javascript)](https://github.com/SudoPlz/react-native-bugsnag/wiki/Translating-minified-gibberish-errors-(consuming-sourcemaps))
+3. [(Optional) Upload sourcemaps of your project to bugsnag
+(in case you need to deobfuscate errors coming from minified javascript)](https://github.com/SudoPlz/react-native-bugsnag/wiki/Translating-minified-gibberish-errors-(consuming-sourcemaps))
 4. Enjoy
 
 
