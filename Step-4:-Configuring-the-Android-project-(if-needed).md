@@ -29,7 +29,7 @@
 	```
 	import com.pintersudoplz.rnbugsnag.RNBugsnagPackage;
 	```
-	and then within your `getPackages` add the line with the comment
+	and then within your `getPackages` check to see if the line with the comment is there. If not add it.
 	
 	```java
 	@Override
