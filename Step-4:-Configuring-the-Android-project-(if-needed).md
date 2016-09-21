@@ -7,7 +7,7 @@
 	project(':react-native-bugsnag').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-bugsnag/android')
 	```
 
-2. Go to your app/settings.gradle and add the following line in the end:
+2. Go to your app/build.gradle and add the following line in the end:
 	```java
 	dependencies {
 	    compile fileTree(dir: 'libs', include: ['*.jar'])
@@ -18,7 +18,7 @@
 	    compile project(':react-native-bugsnag')	//<--Add this line
 	}
 	```
-3. Go to your `manifest.xml` and add the following line within the application tag replacing `YOUR_API_KEY`:
+3. Go to your `AndroidManifest.xml` and add the following line within the application tag replacing `YOUR_API_KEY`:
 
 	```
 	<meta-data android:name="com.bugsnag.android.API_KEY" android:value="YOUR_API_KEY"/>
