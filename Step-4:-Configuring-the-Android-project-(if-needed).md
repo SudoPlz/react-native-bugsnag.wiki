@@ -23,6 +23,7 @@
 	```
 	<meta-data android:name="com.bugsnag.android.API_KEY" android:value="YOUR_API_KEY"/>
 	```
+Example: [here](https://github.com/SudoPlz/react-native-bugsnag/blob/master/Example/android/app/src/main/AndroidManifest.xml#L28)
 	
 4. Go to your `MainApplication.java` and add the following code:
 
