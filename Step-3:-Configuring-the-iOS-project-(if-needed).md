@@ -40,6 +40,8 @@
 	<string>whatever_your_api_key_is</string>
 	```
 Of course you only replace the `string` and not the `key`. But you already knew that I guess.
+Example: [Your key should go here](https://github.com/SudoPlz/react-native-bugsnag/blob/master/Example/ios/Example/Info.plist#L6).
+
 
 [android-installation]: http://docs.bugsnag.com/platforms/android/#installation
 [ios-installation]:     http://docs.bugsnag.com/platforms/ios-objc/#installation
